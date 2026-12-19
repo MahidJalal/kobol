@@ -30,7 +30,7 @@ Option 2: Boot on a PC, USB Stick, or Virtual Machine (kore_7.3_Installer.iso)
 2. For Virtual Machines: Mount the .iso in an x86_64 VM with UEFI firmware enabled and boot.
 3. For Physical Hardware: Write the image to a FAT32-formatted USB drive (or use kore_Setup.exe), select the USB drive in your PC's UEFI boot menu, and start kore.
 
-![kore 7.3 Login](assets/Default Login.png)
+![kore 7.3 Login](assets/DefaultLogin.png)
 Login screen
 
 **_Key Features_**
