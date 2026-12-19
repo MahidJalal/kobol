@@ -1,15 +1,15 @@
 # kobol
 kobol is yet to awaken ye...
 
-**Kore OS 7.3 (kobol)**
+**kore 7.3 (kobol)**
 
-Kore OS is a compact, proprietary operating system built on the kobol micro-kernel. Designed for speed on the least hardware and maximum capability.
+kore is a compact, proprietary operating system built on the kobol micro-kernel. Designed for speed on the least hardware and maximum capability.
 
 **Download & Release Files**
 
 All official builds—including the latest release and archived previous versions—are available on the Releases page.
-• KoreOS_7.3_Installer.iso — Bootable install disk.
-• KoreOS_Setup.exe — Windows installer and launcher for deploying Kore OS to a local folder, preparing a bootable FAT32 USB stick, or running the Windows desktop preview.
+• kore_7.3_Installer.iso — Bootable install disk.
+• kore_Setup.exe — Windows installer and launcher for deploying kore to a local folder, preparing a bootable FAT32 USB stick, or running the Windows desktop preview.
 Tip: You can verify the integrity of your download using the SHA-256 checksum listed next to each asset on the Releases page.
 
 **Updates**
@@ -18,17 +18,17 @@ As the software receives patches and updates, you will find newer releases on th
 
 **_Quick Start & Installation_**
 
-Option 1: Windows Desktop Preview & Setup (KoreOS_Setup.exe)
+Option 1: Windows Desktop Preview & Setup (kore_Setup.exe)
 
-1. Download KoreOS_Setup.exe from the latest release.
+1. Download kore_Setup.exe from the latest release.
 2. Run the executable on Windows to copy system files to a local directory or prepare a removable FAT32 USB drive.
-3. Launch the Windows desktop preview window to test Kore OS directly inside Windows without rebooting.
+3. Launch the Windows desktop preview window to test kore directly inside Windows without rebooting.
 
-Option 2: Boot on a PC, USB Stick, or Virtual Machine (KoreOS_7.3_Installer.iso)
+Option 2: Boot on a PC, USB Stick, or Virtual Machine (kore_7.3_Installer.iso)
 
-1. Download KoreOS_7.3_Installer.iso from the latest release.
+1. Download kore_7.3_Installer.iso from the latest release.
 2. For Virtual Machines: Mount the .iso in an x86_64 VM with UEFI firmware enabled and boot.
-3. For Physical Hardware: Write the image to a FAT32-formatted USB drive (or use KoreOS_Setup.exe), select the USB drive in your PC's UEFI boot menu, and start Kore OS.
+3. For Physical Hardware: Write the image to a FAT32-formatted USB drive (or use kore_Setup.exe), select the USB drive in your PC's UEFI boot menu, and start kore.
 
 **_Key Features_**
 
@@ -50,14 +50,14 @@ Need high contrast or retro styling? Toggle Monochrome Mode anytime with Start +
 • Full support for mouse, keyboard-only navigation, and touchscreens.
 • Includes a built-in On-Screen Keyboard accessible directly from the taskbar tray for touch or pointer typing.
 
-**Applications, Storage & Kodiak**
+**Applications, Storage & kodiak**
 
-• Native .kobol Binaries: Core applications run from /bin and can also be launched directly from external storage devices such as /mnt/usb0.
+• .kobol Binaries: Core applications run from /bin and can also be launched directly from external storage devices such as /mnt/usb0.
 • Plug-and-Play External Drives: Connecting a USB drive automatically triggers a desktop notification and opens Explorer.
-• Kodiak Development: Write and compile custom user-space .kodiak programmes for Kore OS.
+• Kodiak Development: Write and compile custom user-space .kodiak programmes for kore.
 
 _**License & Copyright**_
 
 Copyright © 2026 Mahid Jalal (trading as APPLICATED). All rights reserved.
-Kore OS, the kobol micro-kernel, KOBRA, Kodiak, and all associated binaries, disk images, visual themes, and assets are proprietary software. Free to download and execute for personal or evaluation use only. Redistribution, modification, decompilation, or commercial use is strictly prohibited without prior written permission.
+kore, the kobol micro-kernel, kobra, kodiak, and all associated binaries, disk images, visual themes, and assets are proprietary software. Free to download and execute for personal or evaluation use only. Redistribution, modification, decompilation, or commercial use is strictly prohibited without prior written permission.
 See the LICENSE file for full terms and conditions.
