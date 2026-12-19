@@ -30,6 +30,9 @@ Option 2: Boot on a PC, USB Stick, or Virtual Machine (kore_7.3_Installer.iso)
 2. For Virtual Machines: Mount the .iso in an x86_64 VM with UEFI firmware enabled and boot.
 3. For Physical Hardware: Write the image to a FAT32-formatted USB drive (or use kore_Setup.exe), select the USB drive in your PC's UEFI boot menu, and start kore.
 
+![kore 7.3 Desktop](assets/Default_Login.png)
+Login screen
+
 **_Key Features_**
 
 
@@ -37,18 +40,35 @@ Option 2: Boot on a PC, USB Stick, or Virtual Machine (kore_7.3_Installer.iso)
 
 Switch instantly between seven built-in visual themes via Settings or by pressing Start + P:
 • Fluency
+![kore 7.3 Desktop](assets/Fluency.png)
+
 • Night
+![kore 7.3 Desktop](assets/Night.png)
+
 • Nostalgia
+![kore 7.3 Desktop](assets/Nostalgia.png)
+
 • Millenium
-• Aero Glass
+![kore 7.3 Desktop](assets/Millenium.png)
+
 • Interface
+![kore 7.3 Desktop](assets/Interface.png)
+
 • DOS
+![kore 7.3 Desktop](assets/DOS.png)
+
+
 Need high contrast or retro styling? Toggle Monochrome Mode anytime with Start + M.
 
 **Flexible Input Support**
 
 • Full support for mouse, keyboard-only navigation, and touchscreens.
 • Includes a built-in On-Screen Keyboard accessible directly from the taskbar tray for touch or pointer typing.
+
+![kore 7.3 Desktop](assets/Explorer.png)
+![kore 7.3 Desktop](assets/Start.png)
+
+
 
 **Applications, Storage & kodiak**
 
@@ -61,3 +81,6 @@ _**License & Copyright**_
 Copyright © 2026 Mahid Jalal (trading as APPLICATED). All rights reserved.
 kore, the kobol micro-kernel, kobra, kodiak, and all associated binaries, disk images, visual themes, and assets are proprietary software. Free to download and execute for personal or evaluation use only. Redistribution, modification, decompilation, or commercial use is strictly prohibited without prior written permission.
 See the LICENSE file for full terms and conditions.
+
+
+![kore 7.3 Desktop](assets/SSOF.png)
