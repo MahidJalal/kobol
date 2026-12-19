@@ -30,7 +30,7 @@ Option 2: Boot on a PC, USB Stick, or Virtual Machine (kore_7.3_Installer.iso)
 2. For Virtual Machines: Mount the .iso in an x86_64 VM with UEFI firmware enabled and boot.
 3. For Physical Hardware: Write the image to a FAT32-formatted USB drive (or use kore_Setup.exe), select the USB drive in your PC's UEFI boot menu, and start kore.
 
-![kore 7.3 Desktop](assets/Default_Login.png)
+![kore 7.3 Login](assets/Default Login.png)
 Login screen
 
 **_Key Features_**
@@ -65,8 +65,8 @@ Need high contrast or retro styling? Toggle Monochrome Mode anytime with Start +
 • Full support for mouse, keyboard-only navigation, and touchscreens.
 • Includes a built-in On-Screen Keyboard accessible directly from the taskbar tray for touch or pointer typing.
 
-![kore 7.3 Desktop](assets/Explorer.png)
-![kore 7.3 Desktop](assets/Start.png)
+![kore 7.3 Explorer](assets/Explorer.png)
+![kore 7.3 Start](assets/Start.png)
 
 
 
@@ -83,4 +83,4 @@ kore, the kobol micro-kernel, kobra, kodiak, and all associated binaries, disk i
 See the LICENSE file for full terms and conditions.
 
 
-![kore 7.3 Desktop](assets/SSOF.png)
+![kore 7.3 ERR_CRITICAL PROCESS DIED](assets/SSOF.png)
