@@ -3,6 +3,9 @@ kobol is yet to awaken ye...
 
 **kore 7.3 (kobol)**
 
+![kore 7.3 Login](assets/Splash.png)
+
+
 kore is a compact, proprietary operating system built on the kobol micro-kernel. Designed for speed on the least hardware and maximum capability.
 
 **Download & Release Files**
